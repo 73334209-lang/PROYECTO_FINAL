@@ -1,4 +1,4 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
 Partial Class FormPrincipal
     Inherits System.Windows.Forms.Form
 
@@ -101,8 +101,11 @@ Partial Class FormPrincipal
         MenuStripPrincipal = New MenuStrip()
         InicioToolStripMenuItem = New ToolStripMenuItem()
         PersonasToolStripMenuItem = New ToolStripMenuItem()
+        UsuariosToolStripMenuItem = New ToolStripMenuItem()
+        EstudiantesPersonasToolStripMenuItem = New ToolStripMenuItem()
+        DocentesPersonasToolStripMenuItem = New ToolStripMenuItem()
         MantenimientoDePersonasToolStripMenuItem = New ToolStripMenuItem()
-        SeparadorToolStripMenuItem = New ToolStripMenuItem()
+        SeparadorToolStripMenuItem = New ToolStripSeparator()
         CerrarMenúToolStripMenuItem = New ToolStripMenuItem()
         AcadémicoToolStripMenuItem = New ToolStripMenuItem()
         MantenimientoAcadémicoToolStripMenuItem = New ToolStripMenuItem()
@@ -122,17 +125,25 @@ Partial Class FormPrincipal
         ConsultasToolStripMenuItem = New ToolStripMenuItem()
         ConsultasGeneralesToolStripMenuItem = New ToolStripMenuItem()
         EstudiantesToolStripMenuItem = New ToolStripMenuItem()
+        DocentesConsultasToolStripMenuItem = New ToolStripMenuItem()
         MatrículasToolStripMenuItem = New ToolStripMenuItem()
         PagosToolStripMenuItem = New ToolStripMenuItem()
+        HorariosConsultasToolStripMenuItem = New ToolStripMenuItem()
         AsistenciaToolStripMenuItem = New ToolStripMenuItem()
         CalificacionesToolStripMenuItem = New ToolStripMenuItem()
         ReportesToolStripMenuItem = New ToolStripMenuItem()
         EstudiantesToolStripMenuItem1 = New ToolStripMenuItem()
+        DocentesReportesToolStripMenuItem = New ToolStripMenuItem()
+        CarrerasReportesToolStripMenuItem = New ToolStripMenuItem()
+        CursosReportesToolStripMenuItem = New ToolStripMenuItem()
         MatrículasToolStripMenuItem1 = New ToolStripMenuItem()
         PagosToolStripMenuItem1 = New ToolStripMenuItem()
         AsistenciaToolStripMenuItem1 = New ToolStripMenuItem()
         CalificacionesToolStripMenuItem1 = New ToolStripMenuItem()
         HorariosToolStripMenuItem = New ToolStripMenuItem()
+        pnlBarraInferior = New Panel()
+        lblEstadoConexion = New Label()
+        lblBarraInfo = New Label()
         AyudaToolStripMenuItem = New ToolStripMenuItem()
         ManualDeUsuarioToolStripMenuItem = New ToolStripMenuItem()
         AcercaDelSistemaToolStripMenuItem = New ToolStripMenuItem()
@@ -154,15 +165,16 @@ Partial Class FormPrincipal
         ' 
         ' pnlEncabezado
         ' 
-        pnlEncabezado.BackColor = Color.MidnightBlue
+        pnlEncabezado.BackColor = Color.FromArgb(CByte(11), CByte(60), CByte(120))
         pnlEncabezado.Controls.Add(PictureBox1)
         pnlEncabezado.Controls.Add(Label4)
         pnlEncabezado.Controls.Add(Label3)
         pnlEncabezado.Controls.Add(Label2)
         pnlEncabezado.Controls.Add(Label1)
-        pnlEncabezado.Location = New Point(1, 0)
+        pnlEncabezado.Dock = DockStyle.Top
+        pnlEncabezado.Location = New Point(0, 0)
         pnlEncabezado.Name = "pnlEncabezado"
-        pnlEncabezado.Size = New Size(1418, 125)
+        pnlEncabezado.Size = New Size(1422, 118)
         pnlEncabezado.TabIndex = 0
         ' 
         ' PictureBox1
@@ -824,11 +836,32 @@ Partial Class FormPrincipal
         ' 
         ' PersonasToolStripMenuItem
         ' 
-        PersonasToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {MantenimientoDePersonasToolStripMenuItem, SeparadorToolStripMenuItem, CerrarMenúToolStripMenuItem})
+        PersonasToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {UsuariosToolStripMenuItem, EstudiantesPersonasToolStripMenuItem, DocentesPersonasToolStripMenuItem, MantenimientoDePersonasToolStripMenuItem, SeparadorToolStripMenuItem, CerrarMenúToolStripMenuItem})
         PersonasToolStripMenuItem.ForeColor = Color.Navy
         PersonasToolStripMenuItem.Name = "PersonasToolStripMenuItem"
         PersonasToolStripMenuItem.Size = New Size(129, 27)
         PersonasToolStripMenuItem.Text = "👥  Personas "
+        ' 
+        ' UsuariosToolStripMenuItem
+        ' 
+        UsuariosToolStripMenuItem.ForeColor = Color.Navy
+        UsuariosToolStripMenuItem.Name = "UsuariosToolStripMenuItem"
+        UsuariosToolStripMenuItem.Size = New Size(308, 28)
+        UsuariosToolStripMenuItem.Text = "Usuarios"
+        ' 
+        ' EstudiantesPersonasToolStripMenuItem
+        ' 
+        EstudiantesPersonasToolStripMenuItem.ForeColor = Color.Navy
+        EstudiantesPersonasToolStripMenuItem.Name = "EstudiantesPersonasToolStripMenuItem"
+        EstudiantesPersonasToolStripMenuItem.Size = New Size(308, 28)
+        EstudiantesPersonasToolStripMenuItem.Text = "Estudiantes"
+        ' 
+        ' DocentesPersonasToolStripMenuItem
+        ' 
+        DocentesPersonasToolStripMenuItem.ForeColor = Color.Navy
+        DocentesPersonasToolStripMenuItem.Name = "DocentesPersonasToolStripMenuItem"
+        DocentesPersonasToolStripMenuItem.Size = New Size(308, 28)
+        DocentesPersonasToolStripMenuItem.Text = "Docentes"
         ' 
         ' MantenimientoDePersonasToolStripMenuItem
         ' 
@@ -839,17 +872,15 @@ Partial Class FormPrincipal
         ' 
         ' SeparadorToolStripMenuItem
         ' 
-        SeparadorToolStripMenuItem.ForeColor = Color.Navy
         SeparadorToolStripMenuItem.Name = "SeparadorToolStripMenuItem"
-        SeparadorToolStripMenuItem.Size = New Size(308, 28)
-        SeparadorToolStripMenuItem.Text = "Separador"
+        SeparadorToolStripMenuItem.Size = New Size(305, 6)
         ' 
         ' CerrarMenúToolStripMenuItem
         ' 
         CerrarMenúToolStripMenuItem.ForeColor = Color.Navy
         CerrarMenúToolStripMenuItem.Name = "CerrarMenúToolStripMenuItem"
         CerrarMenúToolStripMenuItem.Size = New Size(308, 28)
-        CerrarMenúToolStripMenuItem.Text = "Cerrar menú"
+        CerrarMenúToolStripMenuItem.Text = "Salir del sistema"
         ' 
         ' AcadémicoToolStripMenuItem
         ' 
@@ -961,7 +992,7 @@ Partial Class FormPrincipal
         ' 
         ' ConsultasToolStripMenuItem
         ' 
-        ConsultasToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {ConsultasGeneralesToolStripMenuItem, EstudiantesToolStripMenuItem, MatrículasToolStripMenuItem, PagosToolStripMenuItem, AsistenciaToolStripMenuItem, CalificacionesToolStripMenuItem})
+        ConsultasToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {ConsultasGeneralesToolStripMenuItem, EstudiantesToolStripMenuItem, DocentesConsultasToolStripMenuItem, MatrículasToolStripMenuItem, PagosToolStripMenuItem, HorariosConsultasToolStripMenuItem, AsistenciaToolStripMenuItem, CalificacionesToolStripMenuItem})
         ConsultasToolStripMenuItem.ForeColor = Color.Navy
         ConsultasToolStripMenuItem.Name = "ConsultasToolStripMenuItem"
         ConsultasToolStripMenuItem.Size = New Size(136, 27)
@@ -979,6 +1010,12 @@ Partial Class FormPrincipal
         EstudiantesToolStripMenuItem.Size = New Size(246, 28)
         EstudiantesToolStripMenuItem.Text = "Estudiantes"
         ' 
+        ' DocentesConsultasToolStripMenuItem
+        ' 
+        DocentesConsultasToolStripMenuItem.Name = "DocentesConsultasToolStripMenuItem"
+        DocentesConsultasToolStripMenuItem.Size = New Size(246, 28)
+        DocentesConsultasToolStripMenuItem.Text = "Docentes"
+        ' 
         ' MatrículasToolStripMenuItem
         ' 
         MatrículasToolStripMenuItem.Name = "MatrículasToolStripMenuItem"
@@ -990,6 +1027,12 @@ Partial Class FormPrincipal
         PagosToolStripMenuItem.Name = "PagosToolStripMenuItem"
         PagosToolStripMenuItem.Size = New Size(246, 28)
         PagosToolStripMenuItem.Text = "Pagos"
+        ' 
+        ' HorariosConsultasToolStripMenuItem
+        ' 
+        HorariosConsultasToolStripMenuItem.Name = "HorariosConsultasToolStripMenuItem"
+        HorariosConsultasToolStripMenuItem.Size = New Size(246, 28)
+        HorariosConsultasToolStripMenuItem.Text = "Horarios"
         ' 
         ' AsistenciaToolStripMenuItem
         ' 
@@ -1005,7 +1048,7 @@ Partial Class FormPrincipal
         ' 
         ' ReportesToolStripMenuItem
         ' 
-        ReportesToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {EstudiantesToolStripMenuItem1, MatrículasToolStripMenuItem1, PagosToolStripMenuItem1, AsistenciaToolStripMenuItem1, CalificacionesToolStripMenuItem1, HorariosToolStripMenuItem})
+        ReportesToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {EstudiantesToolStripMenuItem1, DocentesReportesToolStripMenuItem, CarrerasReportesToolStripMenuItem, CursosReportesToolStripMenuItem, MatrículasToolStripMenuItem1, PagosToolStripMenuItem1, AsistenciaToolStripMenuItem1, CalificacionesToolStripMenuItem1, HorariosToolStripMenuItem})
         ReportesToolStripMenuItem.ForeColor = Color.Navy
         ReportesToolStripMenuItem.Name = "ReportesToolStripMenuItem"
         ReportesToolStripMenuItem.Size = New Size(129, 27)
@@ -1014,8 +1057,26 @@ Partial Class FormPrincipal
         ' EstudiantesToolStripMenuItem1
         ' 
         EstudiantesToolStripMenuItem1.Name = "EstudiantesToolStripMenuItem1"
-        EstudiantesToolStripMenuItem1.Size = New Size(196, 28)
+        EstudiantesToolStripMenuItem1.Size = New Size(220, 28)
         EstudiantesToolStripMenuItem1.Text = "Estudiantes"
+        ' 
+        ' DocentesReportesToolStripMenuItem
+        ' 
+        DocentesReportesToolStripMenuItem.Name = "DocentesReportesToolStripMenuItem"
+        DocentesReportesToolStripMenuItem.Size = New Size(220, 28)
+        DocentesReportesToolStripMenuItem.Text = "Docentes"
+        ' 
+        ' CarrerasReportesToolStripMenuItem
+        ' 
+        CarrerasReportesToolStripMenuItem.Name = "CarrerasReportesToolStripMenuItem"
+        CarrerasReportesToolStripMenuItem.Size = New Size(220, 28)
+        CarrerasReportesToolStripMenuItem.Text = "Carreras"
+        ' 
+        ' CursosReportesToolStripMenuItem
+        ' 
+        CursosReportesToolStripMenuItem.Name = "CursosReportesToolStripMenuItem"
+        CursosReportesToolStripMenuItem.Size = New Size(220, 28)
+        CursosReportesToolStripMenuItem.Text = "Cursos"
         ' 
         ' MatrículasToolStripMenuItem1
         ' 
@@ -1080,15 +1141,51 @@ Partial Class FormPrincipal
         CerrarSesiónToolStripMenuItem.Size = New Size(151, 27)
         CerrarSesiónToolStripMenuItem.Text = "🔙 Cerrar sesión"
         ' 
+        ' pnlBarraInferior
+        ' 
+        pnlBarraInferior.BackColor = Color.FromArgb(CByte(245), CByte(250), CByte(254))
+        pnlBarraInferior.Controls.Add(lblEstadoConexion)
+        pnlBarraInferior.Controls.Add(lblBarraInfo)
+        pnlBarraInferior.Dock = DockStyle.Bottom
+        pnlBarraInferior.Location = New Point(0, 831)
+        pnlBarraInferior.Name = "pnlBarraInferior"
+        pnlBarraInferior.Size = New Size(1422, 34)
+        pnlBarraInferior.TabIndex = 3
+        ' 
+        ' lblBarraInfo
+        ' 
+        lblBarraInfo.AutoSize = True
+        lblBarraInfo.Font = New Font("Segoe UI", 9.0F)
+        lblBarraInfo.ForeColor = Color.FromArgb(CByte(22), CByte(50), CByte(79))
+        lblBarraInfo.Location = New Point(16, 8)
+        lblBarraInfo.Name = "lblBarraInfo"
+        lblBarraInfo.Size = New Size(320, 20)
+        lblBarraInfo.Text = "Institución Educativa  |  Sistema Académico v1.0.0"
+        ' 
+        ' lblEstadoConexion
+        ' 
+        lblEstadoConexion.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        lblEstadoConexion.AutoSize = False
+        lblEstadoConexion.Font = New Font("Segoe UI Semibold", 9.0F, FontStyle.Bold)
+        lblEstadoConexion.ForeColor = Color.FromArgb(CByte(46), CByte(155), CByte(98))
+        lblEstadoConexion.Location = New Point(820, 7)
+        lblEstadoConexion.Name = "lblEstadoConexion"
+        lblEstadoConexion.Size = New Size(585, 22)
+        lblEstadoConexion.TextAlign = ContentAlignment.MiddleRight
+        lblEstadoConexion.Text = "● Conectado"
+        ' 
         ' FormPrincipal
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.White
         ClientSize = New Size(1422, 865)
         Controls.Add(pnlContenido)
+        Controls.Add(pnlBarraInferior)
         Controls.Add(pnlEncabezado)
         Name = "FormPrincipal"
-        Text = "FormPrincipal"
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "Sistema de Gestión Académica - Menú Principal"
         pnlEncabezado.ResumeLayout(False)
         pnlEncabezado.PerformLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
@@ -1132,7 +1229,10 @@ Partial Class FormPrincipal
     Friend WithEvents AyudaToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CerrarSesiónToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents MantenimientoDePersonasToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents SeparadorToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents UsuariosToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents EstudiantesPersonasToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents DocentesPersonasToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents SeparadorToolStripMenuItem As ToolStripSeparator
     Friend WithEvents CerrarMenúToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents MantenimientoAcadémicoToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CarrerasToolStripMenuItem As ToolStripMenuItem
@@ -1148,11 +1248,16 @@ Partial Class FormPrincipal
     Friend WithEvents PromediosFinalesToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ConsultasGeneralesToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents EstudiantesToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents DocentesConsultasToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents MatrículasToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents PagosToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents HorariosConsultasToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents AsistenciaToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CalificacionesToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents EstudiantesToolStripMenuItem1 As ToolStripMenuItem
+    Friend WithEvents DocentesReportesToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents CarrerasReportesToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents CursosReportesToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents MatrículasToolStripMenuItem1 As ToolStripMenuItem
     Friend WithEvents PagosToolStripMenuItem1 As ToolStripMenuItem
     Friend WithEvents AsistenciaToolStripMenuItem1 As ToolStripMenuItem
@@ -1200,4 +1305,7 @@ Partial Class FormPrincipal
     Friend WithEvents btnHorarios As Guna.UI2.WinForms.Guna2TileButton
     Friend WithEvents btnMantenimientoAca As Guna.UI2.WinForms.Guna2TileButton
     Friend WithEvents Label26 As Label
+    Friend WithEvents pnlBarraInferior As Panel
+    Friend WithEvents lblBarraInfo As Label
+    Friend WithEvents lblEstadoConexion As Label
 End Class
